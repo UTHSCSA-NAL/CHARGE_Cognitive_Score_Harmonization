@@ -1,2 +1,2 @@
 # CHARGE_Cognitive_Score_Harmonization
- This repository provides an example R script for harmonizing global and domain-specific cognitive scores within an individual CHARGE cohort.
+This repository provides an example R script illustrating the procedure used to harmonize global and domain-specific cognitive scores within individual CHARGE cohorts, as described in our manuscript, “Associations of MRI Biomarkers of Brain Aging, Neurodegeneration, and Vascular Injury With Cognitive Performance and Decline Across the Adult Lifespan: A Racially and Ethnically Diverse Neuroimaging Sample from the CHARGE Consortium,” currently under consideration at Nature Aging.
